@@ -64,7 +64,7 @@ export default function Hero() {
           <div className="relative w-52 sm:w-64 md:w-72">
             <div className="absolute inset-4 rounded-full bg-emerald-200/30 blur-2xl pointer-events-none" />
             <img
-              src="/images/hero-cutout.png"
+              src="images/hero-cutout.png"
               alt={PROFILE.name}
               className="relative w-full h-auto object-cover portrait-blend select-none"
             />

@@ -49,7 +49,7 @@ export const PROJECTS = [
         statLabel: 'Resumes created on the editor',
         visual: {
           type: 'image',
-          src: '/images/cf-editor.jpg',
+          src: 'images/cf-editor.jpg',
           alt: 'CareerForge dynamic resume editor with live A4 preview, font, and spacing controls',
           caption: 'Live Dynamic Editor · Click to zoom',
         },
@@ -62,7 +62,7 @@ export const PROJECTS = [
         statLabel: 'Active users · 38K views · 64K events',
         visual: {
           type: 'image',
-          src: '/images/cf-ga4.png',
+          src: 'images/cf-ga4.png',
           alt: 'Google Analytics snapshot showing 2.3k active users, 2.4k new users, 64k events, and 38k views',
           caption: 'Google Analytics (Nov 2024 – Nov 2026) · Click to zoom',
         },
@@ -75,7 +75,7 @@ export const PROJECTS = [
         statLabel: 'Signed-up users organically',
         visual: {
           type: 'image',
-          src: '/images/cf-jobs.jpg',
+          src: 'images/cf-jobs.jpg',
           alt: 'CareerForge Jobs dashboard showing recommended jobs, filters, and ATS Score & Tailor',
           caption: 'Job Suggestions & AI Tailor · Click to zoom',
         },
@@ -135,7 +135,7 @@ export const PROJECTS = [
         statLabel: 'Delivered sales · R$137.04 flat AOV',
         visual: {
           type: 'image',
-          src: '/images/olist-pbi-sales.jpg',
+          src: 'images/olist-pbi-sales.jpg',
           alt: 'Power BI Sales Performance dashboard connected to PostgreSQL showing R$13.22M sales, 96K orders, R$137.04 AOV, and 93K unique customers',
           caption: 'Power BI · Sales Performance (PostgreSQL) · Click to zoom',
         },
@@ -148,7 +148,7 @@ export const PROJECTS = [
         statLabel: 'Repeat buyers (2,801 of 93,358)',
         visual: {
           type: 'image',
-          src: '/images/olist-pbi-retention.png',
+          src: 'images/olist-pbi-retention.png',
           alt: 'Power BI Customer Behaviour dashboard showing 93K unique customers, 91K one-time buyers, 2,801 repeat buyers, and 3.00% repeat rate',
           caption: 'Power BI · Customer Retention (3.00% Repeat) · Click to zoom',
         },
