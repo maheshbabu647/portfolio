@@ -206,7 +206,7 @@ export default function ProjectJourney() {
     if (currentGlobal > 0) scrollToGlobal(currentGlobal - 1);
   }, [projectIndex, stepIndex, scrollToGlobal]);
 
-  // Desktop scrollytelling: walk through CareerForge (0..3) then Olist (4..7)
+  // Desktop scrollytelling: walk through Olist (0..3) then CareerForge (4..7)
   useEffect(() => {
     const onScroll = () => {
       if (window.innerWidth < 768 || !sectionRef.current) return;
